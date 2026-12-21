@@ -11,11 +11,16 @@ document.addEventListener('DOMContentLoaded', function () {
   const navLinks   = document.getElementById('nav-links');
 
   if (menuToggle && navLinks) {
+    menuToggle.setAttribute('aria-expanded', 'false');
     menuToggle.addEventListener('click', function () {
       navLinks.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', navLinks.classList.contains('active'));
     });
     navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('active'));
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
@@ -311,4 +316,143 @@ document.addEventListener('DOMContentLoaded', function () {
     updateUI();
     startAutoplay();
   });
+});
+
+/* ==========================================================
+
+
+/* ==========================================================
+   SCROLL REVEAL ENGINE
+   Auto-applies animations to known sections.
+   Also honours any manual data-animate / data-stagger attributes.
+   ========================================================== */
+document.addEventListener('DOMContentLoaded', function () {
+
+  if (!('IntersectionObserver' in window)) {
+    /* Old browser: just show everything */
+    document.querySelectorAll('[data-animate], [data-stagger]')
+      .forEach(el => el.classList.add('in-view'));
+    return;
+  }
+
+  /* ---- 1. Auto-tag sections (no HTML edit needed) ---- */
+
+  // Headings → fade-up + divider grow
+  document.querySelectorAll('.section-heading')
+    .forEach(el => el.setAttribute('data-animate', 'fade-up'));
+
+  // Stagger grids
+  document.querySelectorAll(
+    '.programs-slider, .news-grid, .news-page-grid, ' +
+    '.mvv-grid, .process-grid, .highlights-grid, .info-strip-grid, ' +
+    '.gallery-grid, .subjects-grid, .leadership-grid, .skills-list, ' +
+    '.counters-grid'
+  ).forEach(el => el.setAttribute('data-stagger', ''));
+
+  // Individual section blocks → fade-up
+  document.querySelectorAll(
+    '.welcome-text, .why-us-text, .news-header, ' +
+    '.about-text, .academic-text, .admissions-text, ' +
+    '.faq-list, .contact-info, .contact-form, ' +
+    '.cta-strip .container, .map-split'
+  ).forEach(el => el.setAttribute('data-animate', 'fade-up'));
+
+  // Images → clip + zoom reveal
+  document.querySelectorAll(
+    '.welcome-image, .about-image, .academic-image, .admissions-image'
+  ).forEach(el => el.setAttribute('data-animate', 'image-reveal'));
+
+  // Counter cards → pop
+  document.querySelectorAll('.counter-card')
+    .forEach(el => el.setAttribute('data-animate', 'fade-up'));
+
+  // Featured article (news page) → zoom-out
+  document.querySelectorAll('.featured-card')
+    .forEach(el => el.setAttribute('data-animate', 'zoom-in'));
+
+  // Events items → slide from right
+  document.querySelectorAll('.event-item')
+    .forEach(el => el.setAttribute('data-animate', 'fade-right'));
+
+  // Leadership cards → fade-up (also inside stagger grid)
+  document.querySelectorAll('.leader-card')
+    .forEach(el => el.setAttribute('data-animate', 'fade-up'));
+
+  /* ---- 2. Observe everything ---- */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -60px 0px'
+  });
+
+  document.querySelectorAll('[data-animate], [data-stagger]')
+    .forEach(el => observer.observe(el));
+
+  /* ---- 3. Reset animations when element leaves viewport (optional) ---- */
+  // Uncomment the block below if you want animations to replay every scroll.
+  /*
+  const replayObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) entry.target.classList.remove('in-view');
+    });
+  }, { threshold: 0.05 });
+  document.querySelectorAll('[data-animate], [data-stagger]')
+    .forEach(el => replayObserver.observe(el));
+  */
+
+  /* ---- 4. Hero parallax (subtle) ---- */
+  const hero = document.querySelector('.hero');
+  if (hero && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y < 800) {
+        hero.style.backgroundPosition = `center ${y * 0.3}px`;
+      }
+    }, { passive: true });
+  }
+
+  /* ---- 5. Number count-up for counters (if you want real numbers) ---- */
+  // Works only on numeric .count values. Non-numeric ("O & A", "DIT", "Kampala")
+  // are skipped automatically.
+  const countObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target.querySelector('.count');
+      if (!el) return;
+      const raw = el.textContent.trim();
+      const match = raw.match(/^(\d+)(%?)$/);
+      if (!match) return; // skip non-numeric
+      const target = parseInt(match[1], 10);
+      const suffix = match[2] || '';
+      const dur = 1400;
+      const start = performance.now();
+      function tick(now) {
+        const t = Math.min((now - start) / dur, 1);
+        const eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(target * eased) + suffix;
+        if (t < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      countObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.4 });
+
+  document.querySelectorAll('.counter-card').forEach(card => {
+    countObserver.observe(card);
+  });
+
+  /* ---- 6. Smooth re-trigger on hash navigation ---- */
+  window.addEventListener('hashchange', () => {
+    const target = document.querySelector(location.hash);
+    if (target && target.hasAttribute('data-animate')) {
+      target.classList.add('in-view');
+    }
+  });
+
 });

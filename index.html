@@ -18,11 +18,11 @@
     <div class="container">
       <div class="top-bar-left">
         <span>
-          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
           Kampala, Kawempe Mbogo
         </span>
         <span>
-          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
           0712858904 / 0702426908
         </span>
       </div>
@@ -45,18 +45,20 @@
         </div>
       </div>
 
-      <nav class="navbar">
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
-          <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      <nav class="navbar" aria-label="Main navigation">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="index.html">Home</a>
+          <a href="index.html" class="active">Home</a>
           <a href="about.html">About Us</a>
           <a href="academics.html">Academics</a>
           <a href="admissions.html">Admissions</a>
           <a href="news.html">News</a>
           <a href="gallery.html">Gallery</a>
           <a href="contact.html">Contact</a>
+          <!-- Mobile-only Apply button -->
+          <a href="admissions.html" class="btn-apply-mobile">Apply Now</a>
         </div>
       </nav>
 
@@ -68,6 +70,7 @@
   <!-- ================= HERO ================= -->
   <section class="hero">
     <div class="hero-content">
+      <span class="hero-eyebrow">Faith-led learning · Future-ready skills</span>
       <h2>
         Empowering Young Minds.
         <span class="hero-sub">Building Strong Character.</span>
@@ -77,6 +80,25 @@
         <a href="admissions.html" class="btn btn-primary">Apply for Admission</a>
         <a href="about.html" class="btn btn-outline">Discover Our School</a>
       </div>
+      <div class="hero-highlights" aria-label="Our learning pathways">
+        <span>O-Level &amp; A-Level</span>
+        <span>Quran &amp; Islamic Studies</span>
+        <span>DIT Skills Training</span>
+      </div>
+    </div>
+    <aside class="hero-note">
+      <span class="hero-note-mark" aria-hidden="true">✦</span>
+      <div>
+        <strong>Learning with purpose</strong>
+        <span>Knowledge, faith and character</span>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ================= FAITH BANNER ================= -->
+  <section class="faith-banner">
+    <div class="container">
+      <p><strong>Bismillah.</strong> A Muslim school where faith guides learning — Quran, character and competence for this life and the next.</p>
     </div>
   </section>
 
@@ -93,19 +115,19 @@
 
       <div class="programs-slider-wrap">
 
-        <button class="slider-arrow prev" aria-label="Previous">
-          <svg viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+        <button class="slider-arrow prev" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
         </button>
 
-        <button class="slider-arrow next" aria-label="Next">
-          <svg viewBox="0 0 24 24"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg>
+        <button class="slider-arrow next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg>
         </button>
 
         <div class="programs-slider">
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
             </div>
             <h3>New Curriculum</h3>
             <p>Learners follow Uganda's competence-based curriculum with emphasis on practical learning, critical thinking, and real-world skills.</p>
@@ -114,7 +136,7 @@
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h10v2H4v-2z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h10v2H4v-2z"/></svg>
             </div>
             <h3>Secondary Education</h3>
             <p>A strong academic foundation in sciences, arts and languages designed to prepare learners for advanced studies and examinations.</p>
@@ -123,7 +145,7 @@
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="m21 6-3-3H6L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6zM8 4h8l2 2H6l2-2zm4 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 6-3-3H6L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6zM8 4h8l2 2H6l2-2zm4 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
             </div>
             <h3>DIT Skills Training</h3>
             <p>Practical vocational training under DIT that equips learners with hands-on, employable skills for real-world opportunities.</p>
@@ -132,7 +154,7 @@
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V6l-8-4z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V6l-8-4z"/></svg>
             </div>
             <h3>Faith &amp; Character</h3>
             <p>Islamic values, discipline and integrity are at the heart of everything we do — shaping learners into principled, God-fearing young adults.</p>
@@ -141,7 +163,7 @@
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 3.5 2.35 4.76 5.25.76-3.8 3.71.9 5.23L12 17.75l-4.7 2.47.9-5.23-3.8-3.71 5.25-.76L12 5.5z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 3.5 2.35 4.76 5.25.76-3.8 3.71.9 5.23L12 17.75l-4.7 2.47.9-5.23-3.8-3.71 5.25-.76L12 5.5z"/></svg>
             </div>
             <h3>Patriotism Club</h3>
             <p>An active patriotism club nurturing love for country, service, discipline and responsible citizenship among learners.</p>
@@ -150,7 +172,7 @@
 
           <div class="program-card">
             <div class="program-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.42 0-8 2.24-8 5v3h16v-3c0-2.76-3.58-5-8-5z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.42 0-8 2.24-8 5v3h16v-3c0-2.76-3.58-5-8-5z"/></svg>
             </div>
             <h3>Dedicated Faculty</h3>
             <p>Experienced and caring teachers who mentor every learner academically, morally and spiritually throughout their journey.</p>
@@ -159,7 +181,7 @@
 
         </div>
 
-        <div class="slider-dots"></div>
+        <div class="slider-dots" aria-hidden="true"></div>
 
       </div>
     </div>
@@ -248,6 +270,7 @@
             <span class="news-tag">Achievement</span>
             <h3>Learners Excel at Regional Quran Competition</h3>
             <p>Our students represented the school with distinction in this year's regional Quran recitation and Tajweed competition.</p>
+            <a href="news.html" class="read-more">Read More &rarr;</a>
           </div>
         </article>
 
@@ -259,17 +282,19 @@
             <span class="news-tag">Patriotism Club</span>
             <h3>Patriotism Club Leads Community Service Drive</h3>
             <p>Members of our patriotism club organised a community clean-up and awareness drive, showing love for country and service to the community.</p>
+            <a href="news.html" class="read-more">Read More &rarr;</a>
           </div>
         </article>
 
         <article class="news-card">
           <div class="news-image">
-            <img src="images/house.jpg" alt="Classroom">
+            <img src="images/house.jpg" alt="Inter-house sports day">
           </div>
           <div class="news-body">
             <span class="news-tag">Sports</span>
             <h3>Inter-House Sports Day a Resounding Success</h3>
             <p>Teamwork, resilience and school spirit on full display at our annual sports gala.</p>
+            <a href="news.html" class="read-more">Read More &rarr;</a>
           </div>
         </article>
 
@@ -304,32 +329,27 @@
         </div>
         <p>A Muslim secondary school providing quality education and skills development in a disciplined, faith-guided and supportive environment.</p>
 
-        <!-- Social Links -->
+        <!-- Social Links — replace placeholders -->
         <div class="footer-social">
 
-          <!-- Facebook — replace URL with your page -->
           <a href="https://www.facebook.com/YOURPAGE" class="facebook" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24"><path d="M13.5 9H16l.5-3h-3V4.5c0-.9.3-1.5 1.6-1.5H17V.2C16.7.1 15.7 0 14.6 0 12.2 0 10.5 1.5 10.5 4.2V6H8v3h2.5v9h3V9z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 9H16l.5-3h-3V4.5c0-.9.3-1.5 1.6-1.5H17V.2C16.7.1 15.7 0 14.6 0 12.2 0 10.5 1.5 10.5 4.2V6H8v3h2.5v9h3V9z"/></svg>
           </a>
 
-          <!-- Instagram — replace URL with your handle -->
           <a href="https://www.instagram.com/YOURHANDLE" class="instagram" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 3.2a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zm0 10.9a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6zm6.9-11.2a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 3.2a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zm0 10.9a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6zm6.9-11.2a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg>
           </a>
 
-          <!-- TikTok — replace URL with your handle -->
           <a href="https://www.tiktok.com/@YOURHANDLE" class="tiktok" target="_blank" rel="noopener" aria-label="TikTok">
-            <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
           </a>
 
-          <!-- YouTube — optional, delete if not using -->
           <a href="https://www.youtube.com/@YOURCHANNEL" class="youtube" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg viewBox="0 0 24 24"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.3 7.6.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.8 15V8.6l6.1 3.2-6.1 3.2z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.3 7.6.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.8 15V8.6l6.1 3.2-6.1 3.2z"/></svg>
           </a>
 
-          <!-- WhatsApp (already have this — direct chat) -->
           <a href="https://wa.me/256702426908" class="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2.2C6.6 2.2 2.2 6.6 2.2 12c0 1.7.4 3.4 1.3 4.9L2.2 22l5.3-1.4c1.4.8 3 1.2 4.6 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2zm0 17.9c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.8-1.3-1.3-2.9-1.3-4.4 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.9 8.4-8.6 8.4z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2.2C6.6 2.2 2.2 6.6 2.2 12c0 1.7.4 3.4 1.3 4.9L2.2 22l5.3-1.4c1.4.8 3 1.2 4.6 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2zm0 17.9c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.8-1.3-1.3-2.9-1.3-4.4 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.9 8.4-8.6 8.4z"/></svg>
           </a>
 
         </div>
@@ -350,12 +370,12 @@
 
       <div class="footer-column">
         <h3>Our School</h3>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>O &amp; A-Level Education</div>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Quran &amp; Islamic Studies</div>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>DIT Skills Training</div>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Patriotism Club</div>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Sports &amp; Activities</div>
-        <div class="footer-feature"><svg viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Discipline &amp; Integrity</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>O &amp; A-Level Education</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Quran &amp; Islamic Studies</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>DIT Skills Training</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Patriotism Club</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Sports &amp; Activities</div>
+        <div class="footer-feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>Discipline &amp; Integrity</div>
       </div>
 
       <div class="footer-column">
@@ -363,26 +383,24 @@
         <p>Kampala, Kawempe Mbogo</p>
         <p><a href="tel:0702426908">0702426908</a></p>
         <p><a href="tel:0712858904">0712858904</a></p>
-        <p><a href="mailto:info@gadhafigmail.com">info@gadhafigmail.com</a></p>
-        <p style="margin-top:16px;">
-          <a href="https://wa.me/256702426908" target="_blank" rel="noopener" style="display:inline-block;background:#25d366;color:#fff;padding:10px 18px;border-radius:6px;font-weight:700;font-size:13.5px;">Chat on WhatsApp</a>
-        </p>
+        <p><a href="mailto:info@gadhafi.academy">info@gadhafi.academy</a></p>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>&copy; 2026 Gadhafi Integrated Academy. All Rights Reserved.</p>
-      <p>Website developed by Mathew Codes</p>
+      <p>&copy; 2026 Gadhafi Integrated Academy. All rights reserved.</p>
+      <p>Devotion and Integrity is Security</p>
     </div>
   </footer>
 
-  <!-- ================= FLOATING BUTTONS ================= -->
-  <a href="https://wa.me/256712858904" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2.2C6.6 2.2 2.2 6.6 2.2 12c0 1.7.4 3.4 1.3 4.9L2.2 22l5.3-1.4c1.4.8 3 1.2 4.6 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2zm0 17.9c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.8-1.3-1.3-2.9-1.3-4.4 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.9 8.4-8.6 8.4z"/></svg>
+  <!-- Floating WhatsApp (optional — CSS exists for it) -->
+  <a href="https://wa.me/256702426908" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2.2C6.6 2.2 2.2 6.6 2.2 12c0 1.7.4 3.4 1.3 4.9L2.2 22l5.3-1.4c1.4.8 3 1.2 4.6 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2zm0 17.9c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.8-1.3-1.3-2.9-1.3-4.4 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.9 8.4-8.6 8.4z"/></svg>
   </a>
 
+  <!-- Back to Top -->
   <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-    <svg viewBox="0 0 24 24"><path d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
   </button>
 
   <script src="js/main.js"></script>
